@@ -1,32 +1,31 @@
-# Olá! Eu sou o Davi Luisello 👋
+# Olá, eu sou o Davi Luisello! 👋
 
-Sou estudante do **3º semestre de Engenharia de Software na Universidade de Brasília (UnB — FCTE)**, com foco em desenvolvimento back-end, Programação Orientada a Objetos (POO), estruturas de dados e boas práticas de arquitetura de software.
+Sou estudante de **Engenharia de Software** na **Universidade de Brasília (UnB — FCTE)**, atualmente no 3º semestre, focado em desenvolvimento **Back-end** e construção de APIs RESTful com **Java** e **Spring Boot**.
 
-Atualmente busco oportunidades de **estágio em Desenvolvimento de Software** onde eu possa aplicar meus conhecimentos acadêmicos, evoluir tecnicamente em equipe e construir soluções bem estruturadas.
-
----
-
-### Tecnologias e Ferramentas
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+Busco minha primeira oportunidade de **estágio em desenvolvimento de software**, onde eu possa aplicar meus conhecimentos em lógica, orientação a objetos, bancos de dados e boas práticas de código enquanto aprendo com um time experiente.
 
 ---
 
-### Projetos em Destaque
+### 🛠️ Tecnologias e Ferramentas
 
-* **[Simulador de Notas de Basquete (NBA)](https://github.com/DaviLuisello/CalculaNotaBasquete)** — Aplicação em Java inspirada no modelo de avaliação do SofaScore, aplicando interfaces, classes abstratas, herança, polimorfismo por posição em quadra, tratamento de exceções e documentação UML.
-* **[Gerenciador de Coleção de Board Games](https://github.com/DaviLuisello/GerenciadorBoardGames)** — Sistema em Java estruturado em camadas (`model` e `service`) para controle de acervo pessoal e empréstimos de jogos de tabuleiro, com persistência de dados em CSV.
-* **[Calculadora de Obrigatoriedade Eleitoral](https://github.com/DaviLuisello/ObrigatoriedadeEleitoral)** — Aplicação em Java para verificação das regras de obrigatoriedade e facultatividade do voto conforme a legislação brasileira, com validação de entrada no console.
+* **Linguagens:** Java, C, Python, SQL, HTML/CSS, JavaScript
+* **Back-end & Frameworks:** Spring Boot, Spring Data JPA, APIs REST, Maven, Swagger / OpenAPI
+* **Banco de Dados:** H2 Database
+* **Ferramentas:** Git, GitHub, VS Code, Eclipse, Docker
 
 ---
 
-### Onde me encontrar
+### 🚀 Projetos em Destaque
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-luisello-77a7093a9/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davileaovianna@gmail.com)
+* **[ufc-api](https://github.com/DaviLuisello/ufc-api)** — API REST em **Java e Spring Boot** para gestão de lutadores, registro de lutas, troca automática de cinturão e ranking dinâmico por categoria de peso. Conta com arquitetura em camadas, persistência com Spring Data JPA, documentação Swagger/OpenAPI, carga inicial automática (`CommandLineRunner`) e painel web integrado (HTML/CSS/JS).
+* **[CalculaNotaBasquete](https://github.com/DaviLuisello/CalculaNotaBasquete)** — Simulador em **Java** de avaliação de desempenho de jogadores da NBA inspirado no SofaScore, aplicando POO (interfaces, classes abstratas, polimorfismo), pesos específicos por posição e documentação UML.
+* **[GerenciadorBoardGames](https://github.com/DaviLuisello/GerenciadorBoardGames)** — Aplicação **Java** em camadas (`model` e `service`) para catalogar jogos de tabuleiro, filtrar por número de jogadores, controlar empréstimos e persistir dados em arquivos CSV.
+* **[ObrigatoriedadeEleitoral](https://github.com/DaviLuisello/ObrigatoriedadeEleitoral)** — Aplicação desktop (Swing) e CLI em **Java** que calcula a obrigatoriedade do voto conforme as regras eleitorais brasileiras usando `java.time.LocalDate`.
+
+---
+
+### 📫 Contato
+
+* **LinkedIn:** [linkedin.com/in/davi-luisello-77a7093a9](https://www.linkedin.com/in/davi-luisello-77a7093a9)
+* **GitHub:** [github.com/DaviLuisello](https://github.com/DaviLuisello)
+* **E-mail:** davileaovianna@gmail.com
